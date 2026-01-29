@@ -1,3 +1,4 @@
+
 #  LUCA – Voice Assistant from 10X Technologies
 
 ##  Project Overview
@@ -58,3 +59,4 @@ luca_ai_assistant/
 ├── asr.py # Speech-to-text (Whisper)
 ├── tts.py # Text-to-speech
 └── README.md
+
