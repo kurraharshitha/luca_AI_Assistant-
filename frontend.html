@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>LUCA Voice Assistant</title>
+</head>
+<body>
+  <h2>LUCA – Voice Assistant</h2>
+
+  <input id="text" placeholder="Type here" />
+  <button onclick="sendText()">Send</button>
+
+  <p id="reply"></p>
+
+  <script>
+    async function sendText() {
+      const text = document.getElementById("text").value;
+      const res = await fetch("http://localhost:8000/chat?text=" + text, {
+        method: "POST"
+      });
+      const data = await res.json();
+      document.getElementById("reply").innerText = data.response;
+    }
+  </script>
+</body>
+</html>
